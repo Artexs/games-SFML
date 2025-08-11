@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Pliki źródłowe">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Pliki nagłówkowe">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Pliki zasobów">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Pliki źródłowe\GUI">
+      <UniqueIdentifier>{38f63067-c6b7-4574-91f8-9edf23d6658c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pliki źródłowe\Logika_gry">
+      <UniqueIdentifier>{062dbc97-0b38-40e1-b754-1e270b146898}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pliki nagłówkowe\GUI">
+      <UniqueIdentifier>{ad4333d7-31e2-4e2b-9903-06f9107514a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pliki nagłówkowe\Logika_gry">
+      <UniqueIdentifier>{41ee2860-7b55-4b28-84ef-687fe7bc9201}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Źródło.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="Tetris.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="Dane.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="GUI.cpp">
+      <Filter>Pliki źródłowe\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="Obsluga_planszy.cpp">
+      <Filter>Pliki źródłowe\Logika_gry</Filter>
+    </ClCompile>
+    <ClCompile Include="Obsluga_klocka.cpp">
+      <Filter>Pliki źródłowe\Logika_gry</Filter>
+    </ClCompile>
+    <ClCompile Include="Rysuj_plansze.cpp">
+      <Filter>Pliki źródłowe\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="Rysuj_UI.cpp">
+      <Filter>Pliki źródłowe\GUI</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Tetris.h">
+      <Filter>Pliki nagłówkowe</Filter>
+    </ClInclude>
+    <ClInclude Include="Dane.h">
+      <Filter>Pliki nagłówkowe</Filter>
+    </ClInclude>
+    <ClInclude Include="GUI.h">
+      <Filter>Pliki nagłówkowe\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Obsluga_planszy.h">
+      <Filter>Pliki nagłówkowe\Logika_gry</Filter>
+    </ClInclude>
+    <ClInclude Include="Obsluga_klocka.h">
+      <Filter>Pliki nagłówkowe\Logika_gry</Filter>
+    </ClInclude>
+    <ClInclude Include="Rysuj_plansze.h">
+      <Filter>Pliki nagłówkowe\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Rysuj_UI.h">
+      <Filter>Pliki nagłówkowe\GUI</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

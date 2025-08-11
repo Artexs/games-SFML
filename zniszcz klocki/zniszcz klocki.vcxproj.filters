@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Pliki źródłowe">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Pliki nagłówkowe">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Pliki zasobów">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Pliki nagłówkowe\Render">
+      <UniqueIdentifier>{5d21575c-a1ce-4aed-89e6-4624804a834d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pliki źródłowe\Render">
+      <UniqueIdentifier>{bc28f56b-9392-4a00-bdfc-5ea320abefb4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pliki źródłowe\Dane">
+      <UniqueIdentifier>{e6eb8e8e-ae2e-4142-8693-f425843611e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pliki nagłówkowe\Dane">
+      <UniqueIdentifier>{222c66c3-e64b-4657-8e8f-9f7677384dda}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pliki nagłówkowe\Engine">
+      <UniqueIdentifier>{dd25abf9-7e39-40b6-b030-3603f01b0c61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pliki źródłowe\Engine">
+      <UniqueIdentifier>{ea1f0e2d-edc3-4495-8499-365e8a525d25}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="rysuj_plansze.cpp">
+      <Filter>Pliki źródłowe\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="rysuj_menu.cpp">
+      <Filter>Pliki źródłowe\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="event_handler.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+    <ClCompile Include="dane.cpp">
+      <Filter>Pliki źródłowe\Dane</Filter>
+    </ClCompile>
+    <ClCompile Include="modyfikuj_dane.cpp">
+      <Filter>Pliki źródłowe\Dane</Filter>
+    </ClCompile>
+    <ClCompile Include="kolizje_pilek.cpp">
+      <Filter>Pliki źródłowe\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="fizyka.cpp">
+      <Filter>Pliki źródłowe\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="bonusy.cpp">
+      <Filter>Pliki źródłowe\Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="engine.cpp">
+      <Filter>Pliki źródłowe</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="rysuj_plansze.h">
+      <Filter>Pliki nagłówkowe\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="config.h">
+      <Filter>Pliki zasobów</Filter>
+    </ClInclude>
+    <ClInclude Include="rysuj_menu.h">
+      <Filter>Pliki nagłówkowe\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="event_handler.h">
+      <Filter>Pliki nagłówkowe</Filter>
+    </ClInclude>
+    <ClInclude Include="dane.h">
+      <Filter>Pliki nagłówkowe\Dane</Filter>
+    </ClInclude>
+    <ClInclude Include="modyfikuj_dane.h">
+      <Filter>Pliki nagłówkowe\Dane</Filter>
+    </ClInclude>
+    <ClInclude Include="kolizje_pilek.h">
+      <Filter>Pliki nagłówkowe\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="LOG.h">
+      <Filter>Pliki nagłówkowe</Filter>
+    </ClInclude>
+    <ClInclude Include="fizyka.h">
+      <Filter>Pliki nagłówkowe\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="bonusy.h">
+      <Filter>Pliki nagłówkowe\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="engine.h">
+      <Filter>Pliki nagłówkowe</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

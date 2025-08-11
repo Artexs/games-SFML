@@ -1,0 +1,14 @@
+﻿  Dane.cpp
+  GUI.cpp
+  Obsluga_planszy.cpp
+  Obsluga_klocka.cpp
+  Rysuj_plansze.cpp
+  Rysuj_UI.cpp
+C:\Users\Artek\Desktop\Programowanie\Programowanie\Tetris\Tetris\Rysuj_UI.cpp(129,20): warning C4018: "<": niezgodność typu ze znakiem/bez znaku
+  Tetris.cpp
+  Źródło.cpp
+  Trwa generowanie kodu
+  Previous IPDB not found, fall back to full compilation.
+  All 268 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Zakończono generowanie kodu
+  Tetris.vcxproj -> C:\Users\Artek\Desktop\Programowanie\Programowanie\Tetris\Release\Tetris.exe
